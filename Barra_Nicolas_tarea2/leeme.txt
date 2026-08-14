@@ -1,0 +1,3 @@
+Mover a src los archivos AVLK.java y Main.java, ejecutar el main en donde se prueban todas las funcionalidades de la clase AVLK ademas se chequea si cumplen las actualizaciones de peso y altura al insertar y eliminar.
+
+Integrantes: Nicolas Ignacio Barra Celedon

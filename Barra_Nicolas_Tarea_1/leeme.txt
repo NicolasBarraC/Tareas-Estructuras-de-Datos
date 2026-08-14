@@ -1,0 +1,5 @@
+Instrucciones para compilar la tarea
+
+Se debe ejecutar la clase Main en donde se encuentran todos los métodos de la clase movingObject probados, notar que movingObject utiliza la clase coordenada y nodo
+
+Integrantes: Nicolas Ignacio Barra Celedón

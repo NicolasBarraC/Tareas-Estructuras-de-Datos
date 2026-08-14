@@ -1,0 +1,5 @@
+Integrantes: 
+Nicolás Ignacio González Canales
+Nicolás Ignacio Barra Celedón
+
+Se presenta la clase GrafoCiudades y la clase Main, la clase Main prueba las funcionalidades con éxito de la clase GrafoCiudades, recomendamos que para hacer una prueba rápida de nuestra tarea se ejecute el main poniendo el numero 0 con utilidad Scanner en donde se cargaran unos valores predefinidos de prueba, notar también que estos valores son acorde a la realidad, uno puede añadir cuantas ciudades quiera dinámicamente al ejecutar el main con la respectiva opción, notar también que se puede crear una nueva conexión, ver la mejor ruta a una ciudad (parte 1 de la tarea), listar las ciudades gate (parte 2 de la tarea), listar las ciudades y mostrar el grafo de ciudades.
